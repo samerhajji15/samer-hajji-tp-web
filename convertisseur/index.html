@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertisseur d'unités</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <!-- En-tête et navigation -->
+    <header>
+      <h1>Convertisseur d'unités</h1>
+      <nav aria-label="Navigation principale"><a href="../">Retour à l'accueil</a></nav>
+    </header>
+
+    <!-- Formulaire de conversion -->
+    <section>
+      <h2>Votre conversion</h2>
+      <label for="categorie">Catégorie</label>
+      <select id="categorie">
+        <option value="longueur">Longueur</option>
+        <option value="masse">Masse</option>
+        <option value="temperature">Température</option>
+      </select>
+  
+      <label for="valeur">Valeur à convertir</label>
+      <input type="text" id="valeur" inputmode="decimal">
+  
+      <label for="depart">De</label>
+      <select id="depart"></select>
+  
+      <button type="button" id="inverser">Inverser les unités</button>
+  
+      <label for="arrivee">Vers</label>
+      <select id="arrivee"></select>
+  
+      <p id="resultat" aria-live="polite"></p>
+    </section>
+    <!-- Pied de page -->
+    <footer>
+      <p>Samer Hajji, E-Business</p>
+    </footer>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

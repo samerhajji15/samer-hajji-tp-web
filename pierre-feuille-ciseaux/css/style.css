@@ -1,4 +1,7 @@
-* { box-sizing: border-box; }
+/* Styles de la page (mise en page et responsive) */
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -31,9 +34,13 @@ button {
   cursor: pointer;
 }
 
-button:hover { background: #dcfce7; }
+button:hover {
+  background: #dcfce7;
+}
 
-.choix button { flex: 1; }
+.choix button {
+  flex: 1;
+}
 
 #resultat {
   min-height: 3rem;
@@ -41,5 +48,19 @@ button:hover { background: #dcfce7; }
 }
 
 @media (max-width: 420px) {
-  .choix { flex-direction: column; }
+  .choix {
+  flex-direction: column;
+}
+}
+
+header, footer {
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.1rem;
+}
+
+nav a {
+  color: #1d4ed8;
 }

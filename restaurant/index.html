@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Dar El Bahr</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- En-tête avec menu de navigation -->
+  <header>
+    <p class="logo">Dar El Bahr</p>
+    <button type="button" id="hamburger" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+    <nav id="menu" aria-label="Menu principal">
+      <a href="#accueil">Accueil</a>
+      <a href="#carte">Carte</a>
+      <a href="#apropos">À propos</a>
+      <a href="#reservation">Réservation</a>
+      <a href="../">Mes projets</a>
+    </nav>
+  </header>
+  <main>
+    <section id="accueil">
+      <h1>Dar El Bahr</h1>
+      <p>La cuisine tunisienne de la mer, à Hammamet.</p>
+    </section>
+
+    <!-- Carte des plats en grille -->
+    <section id="carte">
+      <h2>Notre carte</h2>
+      <div class="grille">
+        <article class="plat">
+          <img src="images/couscous.svg" alt="Assiette : Couscous au poisson">
+          <h3>Couscous au poisson</h3>
+          <p>Semoule, mérou et légumes.</p>
+          <p class="prix">22 DT</p>
+        </article>
+        <article class="plat">
+          <img src="images/brik.svg" alt="Assiette : Brik à l’œuf">
+          <h3>Brik à l’œuf</h3>
+          <p>Feuille croustillante, œuf et thon.</p>
+          <p class="prix">5 DT</p>
+        </article>
+        <article class="plat">
+          <img src="images/salade.svg" alt="Assiette : Salade méchouia">
+          <h3>Salade méchouia</h3>
+          <p>Poivrons et tomates grillés.</p>
+          <p class="prix">9 DT</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="apropos">
+      <h2>À propos</h2>
+      <p>Un restaurant familial imaginaire qui cuisine le poisson du jour.</p>
+    </section>
+
+    <!-- Formulaire de réservation validé en JavaScript -->
+    <section id="reservation">
+      <h2>Réservation</h2>
+      <form id="formulaire" novalidate>
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" autocomplete="name">
+        <label for="date">Date</label>
+        <input type="date" id="date">
+        <label for="personnes">Nombre de personnes</label>
+        <input type="number" id="personnes" min="1" max="20">
+        <button type="submit">Réserver</button>
+        <p id="message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <!-- Horaires et coordonnées -->
+  <footer>
+    <p>Ouvert du mardi au dimanche, de 12h à 23h.</p>
+    <p>Avenue de la Plage, Hammamet. Contact : <a href="mailto:contact@darelbahr.example">contact@darelbahr.example</a></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

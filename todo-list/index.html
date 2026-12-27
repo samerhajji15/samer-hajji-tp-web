@@ -8,14 +8,26 @@
 </head>
 <body>
   <main>
-    <h1>Ma To-Do List</h1>
-    <form id="formulaire">
-      <label for="saisie">Nouvelle tâche</label>
-      <input type="text" id="saisie">
-      <button type="submit">Ajouter</button>
-    </form>
-    <ul id="liste"></ul>
-    <p>Tâches restantes : <span id="compteur">0</span></p>
+    <!-- En-tête et navigation -->
+    <header>
+      <h1>Ma To-Do List</h1>
+      <nav aria-label="Navigation principale"><a href="../">Retour à l'accueil</a></nav>
+    </header>
+    <!-- Liste des tâches -->
+    <section>
+      <h2>Mes tâches</h2>
+      <form id="formulaire">
+        <label for="saisie">Nouvelle tâche</label>
+        <input type="text" id="saisie">
+        <button type="submit">Ajouter</button>
+      </form>
+      <ul id="liste"></ul>
+      <p>Tâches restantes : <span id="compteur">0</span></p>
+    </section>
+    <!-- Pied de page -->
+    <footer>
+      <p>Samer Hajji, E-Business</p>
+    </footer>
   </main>
   <script src="js/script.js"></script>
 </body>

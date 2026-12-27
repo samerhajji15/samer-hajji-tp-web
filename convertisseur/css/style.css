@@ -1,0 +1,77 @@
+/* Styles de la page (mise en page et responsive) */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 1rem;
+  font-family: Verdana, sans-serif;
+  background: #1e3a8a;
+  color: #1f2937;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 28rem;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 12px;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+h1 {
+  font-size: 1.5rem;
+}
+
+select, input, button {
+  width: 100%;
+  padding: 0.6rem;
+  font: inherit;
+  border: 2px solid #1e3a8a;
+  border-radius: 8px;
+}
+
+button {
+  background: #1e3a8a;
+  color: #fff;
+  cursor: pointer;
+}
+
+#resultat {
+  min-height: 3rem;
+  font-weight: bold;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+#resultat.erreur {
+  color: #b91c1c;
+}
+
+@media (max-width: 420px) {
+  main {
+  margin: 0 auto;
+  padding: 1rem;
+}
+}
+
+header, footer {
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.1rem;
+}
+
+nav a {
+  color: #1d4ed8;
+}

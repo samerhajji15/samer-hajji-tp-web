@@ -8,16 +8,27 @@
 </head>
 <body>
   <main>
-    <h1>Pierre, feuille, ciseaux</h1>
-    <p>Choisissez votre coup.</p>
-    <div class="choix">
-      <button type="button" data-coup="pierre">✊ Pierre</button>
-      <button type="button" data-coup="feuille">✋ Feuille</button>
-      <button type="button" data-coup="ciseaux">✌️ Ciseaux</button>
-    </div>
-    <p id="resultat" aria-live="polite">La partie commence.</p>
-    <p class="score">Vous : <strong id="score-joueur">0</strong> | Ordinateur : <strong id="score-ordi">0</strong></p>
-    <button type="button" id="reinitialiser">Réinitialiser</button>
+    <!-- En-tête et navigation -->
+    <header>
+      <h1>Pierre, feuille, ciseaux</h1>
+      <nav aria-label="Navigation principale"><a href="../">Retour à l'accueil</a></nav>
+    </header>
+    <!-- Zone de jeu -->
+    <section>
+      <h2>Choisissez votre coup</h2>
+      <div class="choix">
+        <button type="button" data-coup="pierre">✊ Pierre</button>
+        <button type="button" data-coup="feuille">✋ Feuille</button>
+        <button type="button" data-coup="ciseaux">✌️ Ciseaux</button>
+      </div>
+      <p id="resultat" aria-live="polite">La partie commence.</p>
+      <p class="score">Vous : <strong id="score-joueur">0</strong> | Ordinateur : <strong id="score-ordi">0</strong></p>
+      <button type="button" id="reinitialiser">Réinitialiser</button>
+    </section>
+    <!-- Pied de page -->
+    <footer>
+      <p>Samer Hajji, E-Business</p>
+    </footer>
   </main>
   <script src="js/script.js"></script>
 </body>

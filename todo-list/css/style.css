@@ -1,13 +1,65 @@
-* { box-sizing: border-box; }
-body { font-family: Arial, sans-serif; background: #f2f4f8; color: #222; padding: 1rem; }
-main { max-width: 30rem; margin: auto; background: white; padding: 1.5rem; border-radius: 8px; }
-form { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-form label { width: 100%; }
-input[type="text"] { flex: 1; padding: 0.5rem; }
-ul { list-style: none; padding: 0; }
-li { display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #ddd; }
-.terminee span { text-decoration: line-through; color: #666; }
+/* Styles de la page (mise en page et responsive) */
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f4f8;
+  color: #222;
+  padding: 1rem;
+}
+main {
+  max-width: 30rem;
+  margin: auto;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+form label {
+  width: 100%;
+}
+input[type="text"] {
+  flex: 1;
+  padding: 0.5rem;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ddd;
+}
+.terminee span {
+  text-decoration: line-through;
+  color: #666;
+}
 
 @media (max-width: 400px) {
-  form button { width: 100%; }
+  form button {
+  width: 100%;
+}
+}
+
+header, footer {
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.1rem;
+}
+
+nav a {
+  color: #1d4ed8;
+}
+
+li span {
+  overflow-wrap: anywhere;
 }

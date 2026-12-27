@@ -1,0 +1,126 @@
+/* Base */
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  line-height: 1.5;
+  color: #1f2937;
+  background: #f0f9ff;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* En-tête et menu horizontal */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background: #0c4a6e;
+  color: #fff;
+}
+.logo {
+  margin: 0;
+  font-size: 1.4rem;
+}
+nav {
+  display: flex;
+  gap: 1.25rem;
+}
+header a, footer a {
+  color: #fff;
+}
+#hamburger {
+  display: none;
+  font: inherit;
+  padding: 0.4rem 0.8rem;
+}
+
+/* Sections */
+section {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+#accueil {
+  text-align: center;
+}
+
+/* Carte des plats */
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1rem;
+}
+.plat {
+  padding: 1rem;
+  background: #fff;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.plat:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px #0c4a6e40;
+}
+.prix {
+  font-weight: bold;
+  color: #0c4a6e;
+}
+
+/* Formulaire */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 24rem;
+}
+input, form button {
+  font: inherit;
+  padding: 0.6rem;
+}
+form button {
+  background: #0c4a6e;
+  color: #fff;
+  border: 0;
+  cursor: pointer;
+}
+#message {
+  font-weight: bold;
+  color: #166534;
+}
+#message.erreur {
+  color: #b91c1c;
+}
+
+footer {
+  padding: 1rem;
+  text-align: center;
+  background: #0c4a6e;
+  color: #fff;
+  overflow-wrap: anywhere;
+}
+
+/* Mobile : menu hamburger */
+@media (max-width: 640px) {
+  #hamburger {
+    display: block;
+  }
+  nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-top: 0.75rem;
+  }
+  nav.ouvert {
+    display: flex;
+  }
+}
